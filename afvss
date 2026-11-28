@@ -1,7 +1,5 @@
---[[
-    ZalStore — Macro (zall.store)
-    Force Auto + No Recoil (FullScript gun mods, AutoFarm UI shell)
-]]
+--[[ ZalStore — Macro (zall.store)
+    Force Auto + No Recoil (FullScript gun mods, AutoFarm UI shell)]]
 
 if not LPH_OBFUSCATED then
     LPH_NO_VIRTUALIZE = function(f)
